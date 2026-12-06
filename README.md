@@ -42,28 +42,28 @@ The primary tools:
 
 Area                                                              Primary tool
 
-Documentation and knowledge                                       Notion
+Documentation and knowledge   -                                    Notion
 
-Product management                                                Linear or Jira
+Product management         -                                       Linear or Jira
 
-UX and wireframes                                                 Figma
+UX and wireframes         -                                        Figma
 
-AI research and analysis                                          ChatGPT, Claude, Gemini
+AI research and analysis          -                                ChatGPT, Claude, Gemini
 
-Prototyping                                                       Lovable or v0
+Prototyping                    -                                   Lovable or v0
 
-AI-assisted coding                                                Cursor or Claude Code
+AI-assisted coding              -                                  Cursor or Claude Code
 
-API testing                                                       Postman
+API testing                          -                              Postman
 
-Version control                                                   GitHub
+Version control              -                                     GitHub
 
-Database and authentication                                       Supabase
+Database and authentication         -                              Supabase
 
-Automation                                                        n8n
+Automation                      -                                  n8n
 
-Programming fundamentals                                          Python
+Programming fundamentals            -                              Python
 
-AI evaluations and tracing                                        Langfuse or LangSmith
+AI evaluations and tracing       -                                 Langfuse or LangSmith
 
-Analytics                                                         SQL, spreadsheets, PostHog or Amplitude
+Analytics                      -                                   SQL, spreadsheets, PostHog or Amplitude
