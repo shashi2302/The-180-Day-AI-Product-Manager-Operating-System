@@ -1,0 +1,55 @@
+* Jobs to Be Done
+
+Functional, emotional and social jobs; desired outcomes.
+
+Jobs to Be Done (JTBD) is a product discovery framework that looks at why customers "hire" a product to make progress in a given situation, breaking customer motivation into functional, emotional, and social jobs alongside desired outcomes. For a clear breakdown of how product teams use this during discovery, see Product Talk.
+
+The Three Types of Jobs
+
+• Functional jobs: The practical, concrete task a customer wants to complete (for example, getting full during a morning commute or playing music anywhere).
+
+• Emotional jobs: How a customer wants to feel—or avoid feeling—while doing the job, such as feeling confident, less bored, or relaxed after a long day.
+
+• Social jobs: How a customer wants to be perceived by others or fit into a group, like looking knowledgeable, having good taste, or sharing experiences with peers.
+
+Desired Outcomes
+
+• What they are: Desired outcomes are the specific metrics or criteria customers use to judge whether a job was done well—without naming a specific product or feature.
+
+• How they work: They usually describe getting a job done faster, more reliably, or with less effort and friction (for example, reducing setup time or avoiding mistakes).
+
+• Why they matter: Instead of guessing which features to build, teams can spot underserved outcomes where customers struggle today and focus discovery there.
+
+Resources Link:
+
+https://www.producttalk.org/glossary-discovery-jobs-to-be-done/?srsltid=AY6E962uZsMd1k4oBc-xnY543oxaDrPrVm-CiZJhnQN0BV8rMdKnlznK
+
+* Analyse why a contractor uses WhatsApp, Excel, phone calls and paper registers.
+
+Deliverable: Five JTBD statements.
+
+Contractors rely on WhatsApp, Excel, phone calls, and paper registers because these low-friction tools match the fast, chaotic reality of active job sites without requiring extra training or setup. Each tool handles a specific piece of the daily workflow—paper registers capture raw site activity offline, phone calls solve urgent issues in real time, WhatsApp creates a visual paper trail with clients and suppliers, and Excel turns scattered notes into bills and cost totals.
+
+Why These Tools Stick
+
+• Zero learning curve: Site supervisors, workers, and vendors already know how to use a notebook, a phone dialer, and WhatsApp.
+• Works offline and on the move: Paper registers and phone calls don't fail when there is no internet signal in a basement or remote site.
+• Built-in proof: WhatsApp photos, voice notes, and timestamps serve as informal evidence when someone disputes what was agreed upon.
+• Total flexibility: Excel and paper let a contractor track changing material rates, advances, and daily wages without fighting rigid software rules.
+
+Five Jobs to Be Done (JTBD) Statements
+
+1. Capture raw site activity without slowing down work (Functional — Paper Registers)
+	• When I am on a noisy, dusty site managing workers and material deliveries, I want to jot down attendance, measurements, and expenses in seconds, so I can keep work moving without stopping to open an app or type on a screen.
+
+2. Resolve urgent site blockers immediately (Functional — Phone Calls)
+	• When a material shipment is delayed or a supervisor runs into an unexpected site issue, I want to talk directly to the person responsible in real time, so I can make a quick decision and avoid paying idle labor.
+
+3. Create an undisputed record of approvals and progress (Social & Emotional — WhatsApp)
+	• When a client asks for a design change or a vendor delivers materials, I want to send photos, voice notes, and short messages in a shared chat, so I can protect myself from blame later and show the client steady progress.
+
+4. Calculate project margins and generate bills accurately (Functional & Emotional — Excel)
+	• When it is time to submit a running bill or settle vendor payments at the end of the week, I want to pull all scattered numbers into a flexible spreadsheet, so I can feel confident I am not losing money or underbilling for extra work.
+
+5. Stay in control across multiple sites without hiring office staff (Emotional — The Combined Stack)
+	• When I am juggling multiple active projects on a tight budget, I want to run my operations using free, familiar tools my team already has, so I can avoid the cost, setup time, and stress of forcing workers onto complex software.
