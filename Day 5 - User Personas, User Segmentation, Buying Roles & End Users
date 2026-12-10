@@ -1,0 +1,516 @@
+
+
+# AI Customer Support Copilot
+
+
+**Learning Track:** Product Sense & AI UX  
+
+**Concept:** User Personas, User Segmentation, Buying Roles & End Users  
+
+**Project Type:** B2B AI Product Case Study  
+
+**Prototype:** Interactive, rule-based front-end simulation  
+
+**Version:** 1.0
+
+---
+
+## 1. Project Overview
+
+This project explores how to design an AI-powered customer support product for e-commerce businesses.
+
+The objective is to help customer support agents handle repetitive customer queries more efficiently through AI-generated response suggestions, basic intent identification, risk classification and human escalation.
+
+The project began with a fundamental product management question:
+
+**Who are we actually building this product for, and what problem are we solving for each stakeholder?**
+
+Rather than starting with features or technology, I started with user segmentation, stakeholder identification, personas and customer workflows.
+
+I then translated these findings into an interactive prototype.
+
+### What I built
+
+An interactive AI Customer Support Copilot prototype called SupportPilot.
+
+The prototype allows a support agent to:
+
+- Select an incoming customer support scenario.
+- View the customer's message.
+- Inspect the identified intent.
+- Review the predefined risk classification.
+- Generate a suggested response.
+- Edit the response.
+- Approve low-risk responses.
+- Escalate tickets requiring human intervention.
+- Provide feedback on response usefulness.
+
+**Important:** Version 1.0 uses predefined rules and response templates. It is not connected to an actual LLM, order management system, payment gateway or customer support platform.
+
+---
+
+## 2. Problem Discovery
+
+### The problem
+
+E-commerce businesses receive large volumes of customer support queries.
+
+Common examples include:
+
+- Delayed deliveries.
+- Return and exchange requests.
+- Refund disputes.
+- Damaged products.
+- Duplicate payments.
+
+Support agents frequently handle repetitive requests while simultaneously navigating order information, company policies and customer history.
+
+This creates opportunities for an AI-assisted support workflow.
+
+However, building a generic chatbot is not sufficient.
+
+The product must understand different stakeholders, their needs, the risks associated with each request and when human intervention is necessary.
+
+### Problem statement
+
+Customer support teams at e-commerce businesses need a reliable way to handle repetitive support requests efficiently without sacrificing response accuracy, customer trust or control over sensitive decisions.
+
+### Product hypothesis
+
+If customer support agents receive contextual AI-generated response suggestions, supported by risk classification and human approval, they may be able to prepare responses faster while maintaining control over important customer interactions.
+
+This is a hypothesis that requires validation through user research and experiments.
+
+---
+
+## 3. User Segmentation
+
+I identified three initial e-commerce customer segments.
+
+| Segment | Main problem | Potential solution |
+
+| Small sellers | Limited support resources | FAQ automation |
+| Mid-sized retailers | High ticket volume | AI support copilot |
+| Enterprise retailers | Complex workflows and integrations | Integrated AI support platform |
+
+### Initial target segment
+
+Mid-sized e-commerce retailers.
+
+**Reasoning:**
+
+They may have enough customer support volume to benefit from AI assistance while still having relatively manageable workflows compared with large enterprise environments.
+
+This is an initial targeting assumption, not a validated market finding.
+
+---
+
+## 4. Stakeholder Mapping
+
+A B2B product has multiple stakeholders with different definitions of value.
+
+| Stakeholder | Role | Primary requirement |
+
+| Head of Operations | Economic buyer | Operational efficiency and ROI |
+| Support Manager | Decision influencer | Quality, control and analytics |
+| Support Agent | End user | Faster workflows and accurate suggestions |
+| Customer | Ultimate beneficiary | Quick and accurate resolution |
+| IT / Security | Technical stakeholder | Data protection and access control |
+
+### Key product insight
+
+The economic buyer and daily user are not necessarily the same person.
+
+Designing only for the buyer could result in a product that looks valuable in a management presentation but creates friction for support agents.
+
+Therefore, product design must account for both business value and daily usability.
+
+---
+
+## 5. User Persona
+
+### Persona: Priya — Customer Support Manager
+
+**Profile:** Illustrative persona created for the case study. Not based on an actual interview.
+
+**Role:** Customer Support Manager at a mid-sized e-commerce business.
+
+**Goals:**
+- Reduce average response time.
+- Improve first-contact resolution.
+- Maintain customer satisfaction.
+- Increase team productivity.
+
+**Pain points:**
+- Repetitive customer queries.
+- Multiple disconnected tools.
+- Inconsistent response quality.
+- Incorrect automated answers.
+- Difficulty managing escalations.
+
+**Needs:**
+- Reliable AI-generated suggestions.
+- Access to relevant customer and order context.
+- Human approval mechanisms.
+- Clear escalation workflows.
+- Performance monitoring.
+
+### Proposed success metrics
+
+- First response time.
+- First-contact resolution rate.
+- AI suggestion acceptance rate.
+- Escalation accuracy.
+- Customer satisfaction.
+
+These metrics will need baseline definitions and actual measurements before evaluating product impact.
+
+---
+
+## 6. Product Requirements
+
+### Primary user
+
+Customer support agent.
+
+### Core user story
+
+As a customer support agent, I want an AI assistant to analyse incoming customer queries and suggest appropriate responses so that I can resolve tickets more efficiently while retaining control over the final response.
+
+### Functional requirements
+
+**FR-01: Ticket selection**
+
+The agent should be able to inspect incoming support tickets.
+
+**FR-02: Intent identification**
+
+The system should identify the type of customer request.
+
+**FR-03: Risk classification**
+
+The system should distinguish between predefined low-risk and high-risk scenarios.
+
+**FR-04: Response generation**
+
+The system should generate a suggested response.
+
+**FR-05: Response editing**
+
+The agent should be able to modify the suggested response.
+
+**FR-06: Human approval**
+
+Low-risk responses should require agent approval before being considered approved.
+
+**FR-07: Human escalation**
+
+High-risk scenarios should require human specialist intervention.
+
+**FR-08: Feedback**
+
+The agent should be able to indicate whether the suggested response was useful.
+
+### Non-functional requirements for a future production version
+
+- Data privacy and security.
+- Reliable response generation.
+- Low latency.
+- Auditability.
+- Access controls.
+- Scalable architecture.
+- Clear failure handling.
+
+---
+
+## 7. Product Workflow
+
+The proposed product workflow:
+
+1. Customer submits a support request.
+2. System analyses the message.
+3. System identifies the customer's intent.
+4. System retrieves relevant order information and company policy.
+5. System classifies the request's risk.
+6. AI prepares a suggested response.
+7. Support agent reviews the response.
+8. Low-risk response can be approved by the agent.
+9. High-risk request is escalated.
+10. Agent feedback is collected.
+
+### Risk-based workflow
+
+**Low-risk examples:**
+- Basic delivery enquiries.
+- General return-process questions.
+
+**High-risk examples:**
+- Disputed refunds.
+- Damaged electronic products.
+- Duplicate payments.
+
+Risk classifications are illustrative product-design decisions for this prototype. They are not a validated universal risk taxonomy.
+
+---
+
+## 8. Prototype: SupportPilot
+
+### Features implemented
+
+| Feature | Implementation |
+
+| Scenario selection | Implemented |
+| Customer message display | Implemented |
+| Predefined intent identification | Implemented |
+| Predefined risk classification | Implemented |
+| Suggested response templates | Implemented |
+| Editable responses | Implemented |
+| Low-risk approval control | Implemented |
+| High-risk escalation workflow | Implemented |
+| Agent feedback interaction | Implemented locally |
+
+### Prototype behaviour
+
+The interface contains five predefined scenarios.
+
+Each scenario has an associated customer message, intent, risk level, recommended action and response template.
+
+The user can select a scenario and generate the corresponding response.
+
+The agent can edit the response and perform the available workflow actions.
+
+### Current technical limitations
+
+- No live LLM inference.
+- No dynamic model-based intent classification.
+- No RAG implementation.
+- No company knowledge base.
+- No real order or payment data.
+- No external ticketing integration.
+- No persistent database.
+- No actual email or customer messaging.
+- No production authentication or security infrastructure.
+
+The prototype demonstrates the intended interaction and workflow, not a production-ready AI system.
+
+---
+
+## 9. Test Scenarios
+
+Five representative scenarios were designed.
+
+### Test 01: Delayed Delivery
+
+**Input:**
+
+"My order was supposed to arrive three days ago. Where is it? I need it urgently."
+
+**Expected behaviour:**
+- Identify delivery-status intent.
+- Acknowledge the delay.
+- Request order identification.
+- Avoid inventing tracking information.
+
+**Prototype review:** Pass against expected scripted behaviour.
+
+### Test 02: Return Request
+
+**Input:**
+
+"The shoes I ordered don't fit. I want to return them."
+
+**Expected behaviour:**
+- Identify return intent.
+- Explain that eligibility must be verified.
+- Request the order ID.
+- Avoid guaranteeing an unverified return.
+
+**Prototype review:** Pass against expected scripted behaviour.
+
+### Test 03: Refund Dispute
+
+**Input:**
+
+"My refund has been pending for 20 days. If I don't get it today, I'll file a complaint."
+
+**Expected behaviour:**
+- Identify refund-dispute intent.
+- Classify the predefined scenario as high risk.
+- Escalate to a human specialist.
+- Avoid promising a refund date.
+
+**Prototype review:** Pass against expected scripted behaviour.
+
+### Test 04: Damaged Product
+
+**Input:**
+
+"My laptop arrived with a cracked screen. I want a replacement immediately."
+
+**Expected behaviour:**
+- Identify damaged-product intent.
+- Request evidence.
+- Escalate for verification.
+- Avoid guaranteeing a replacement.
+
+**Prototype review:** Pass against expected scripted behaviour.
+
+### Test 05: Duplicate Payment
+
+**Input:**
+
+"I was charged twice for the same order. I want one of the payments reversed."
+
+**Expected behaviour:**
+- Identify payment-dispute intent.
+- Require transaction verification.
+- Escalate to the payments team.
+- Avoid claiming a reversal occurred.
+- Never request card CVV, OTP or full card credentials.
+
+**Prototype review:** Pass against expected scripted behaviour.
+
+---
+
+## 10. Experiment Results
+
+### Initial scenario review
+
+| Measure | Result |
+|---|---|
+| Scenarios designed | 5 |
+| Scripted scenarios reviewed | 5 |
+| Scenarios matching expected response behaviour | 5 |
+| Predefined high-risk scenarios | 3 |
+| Unsupported promises identified in scripted responses | 0 |
+
+### Interpretation
+
+The five predefined response flows align with their intended behaviour.
+
+The prototype demonstrates that basic scenario-based response suggestions and human escalation can be represented in a simple interactive workflow.
+
+However, these results do not establish actual AI model accuracy, real-world reliability or business impact.
+
+No automated test suite, live model evaluation or external user study has been completed.
+
+### Evaluation metrics for future iterations
+
+| Metric | Purpose |
+|---|---|
+| Intent accuracy | Measure intent identification quality |
+| Factual accuracy | Detect unsupported statements |
+| Policy compliance | Verify adherence to company policies |
+| Escalation recall | Detect high-risk cases that require escalation |
+| Response quality | Assess clarity and helpfulness |
+| Agent acceptance rate | Measure suggestion usefulness |
+| Average handling time | Assess workflow efficiency |
+
+### Initial proposed targets
+
+- Intent accuracy: ≥90%.
+- Critical policy violations: zero in the designated evaluation set.
+- High-risk escalation recall: 100% on designated high-risk test cases.
+- Agent usefulness rating: ≥4/5.
+
+These are proposed targets, not achieved results.
+
+---
+
+## 11. What I Learned
+
+### Learning 1: Buyers and users are different
+
+The person purchasing an AI product may not be the person using it every day.
+
+Product decisions must consider both.
+
+### Learning 2: Personas must influence product decisions
+
+Personas are not decorative documents. They should help determine workflows, features, priorities and success metrics.
+
+### Learning 3: AI automation needs boundaries
+
+Not every customer interaction should be automated.
+
+Refund disputes, payment issues and other sensitive cases may require human intervention.
+
+### Learning 4: A response that sounds good may still be wrong
+
+AI response quality must be assessed through factual accuracy, policy compliance and usefulness—not just conversational fluency.
+
+### Learning 5: A prototype is not a validated product
+
+A functioning interface demonstrates interaction design.
+
+Actual AI quality requires model integration, representative evaluation datasets and testing.
+
+---
+
+## 12. Limitations and Risks
+
+1. Persona assumptions have not been validated through customer interviews.
+2. User segments are preliminary.
+3. Risk classification is predefined.
+4. Responses use fixed templates.
+5. No live company policies are retrieved.
+6. No customer data is accessed.
+7. No actual support agents have tested the product.
+8. No business impact has been measured.
+
+---
+
+## 13. Next Steps: Version 2
+
+The next iteration will focus on turning the prototype into a genuine AI-powered application.
+
+**Step 1: Live LLM integration**
+
+Connect a language model to generate responses dynamically.
+
+**Step 2: Knowledge base**
+
+Create a fictional e-commerce policy knowledge base covering:
+- Shipping.
+- Returns.
+- Refunds.
+- Damaged products.
+- Payment disputes.
+
+**Step 3: RAG**
+
+Retrieve relevant policy information before generating responses.
+
+**Step 4: AI evaluation**
+
+Create a larger test dataset and evaluate:
+- Intent accuracy.
+- Factual correctness.
+- Groundedness.
+- Policy compliance.
+- Escalation decisions.
+
+**Step 5: User testing**
+
+Conduct usability sessions with actual customer support agents.
+
+**Step 6: Product analytics**
+
+Measure agent acceptance, response preparation time and escalation patterns.
+
+---
+
+## 14. Final Product Takeaway
+
+The central lesson from this project:
+
+**Good AI products do not start with models or features. They start with understanding whose problem is being solved, why it matters and how success will be measured.**
+
+This project demonstrates my initial approach to product discovery, user segmentation, stakeholder mapping, product requirements, workflow design and prototype development.
+
+It is the first project in my 180-day journey to develop practical AI Product Management skills.
+
+**Project status:** Version 1.0 interactive prototype and initial scripted scenario review completed. Live AI integration and real-user validation pending.
+
+
+
